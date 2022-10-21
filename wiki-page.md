@@ -22,6 +22,6 @@ Compressed css files.
 
 Results: 
 50% decrease in size, 
-26% increase in performance, 
+26% decrease in load time, 
 23% decrease in calls needed to be made
 ![improvmeent](https://user-images.githubusercontent.com/91646589/197223044-4b139926-6547-4b6c-a704-9d67b6a130fb.JPG)
