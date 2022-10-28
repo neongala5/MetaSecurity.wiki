@@ -25,3 +25,8 @@ Results:
 26% decrease in load time, 
 23% decrease in calls needed to be made
 ![improvmeent](https://user-images.githubusercontent.com/91646589/197223044-4b139926-6547-4b6c-a704-9d67b6a130fb.JPG)
+
+10/28 notes:
+We tried one website to measure the mobile speeds. We will continue to find different tools to measure this speed more accurately, but here are our initial results using one tool:
+![compare](https://user-images.githubusercontent.com/91646589/198682811-5e90cbac-349b-4502-82b0-8535cfbf4fd0.JPG)
+
